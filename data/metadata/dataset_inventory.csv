@@ -1,0 +1,167 @@
+file_name,modality,format,size_mb,relative_path
+EVSE-B-HPC-Kernel-Events-Combined.csv,host,.csv,21.28,..\data\raw\host\EVSE-B-HPC-Kernel-Events-Combined.csv
+Readme.txt,host,.txt,0.03,..\data\raw\host\Readme.txt
+EVSE-B-CHARGING-AGRESSIVE-SCAN.csv,host,.csv,5.6,..\data\raw\host\Individual Files\EVSE-B-CHARGING-AGRESSIVE-SCAN.csv
+EVSE-B-charging-backdoor_2.csv,host,.csv,264.69,..\data\raw\host\Individual Files\EVSE-B-charging-backdoor_2.csv
+EVSE-B-charging-benign.csv,host,.csv,130.33,..\data\raw\host\Individual Files\EVSE-B-charging-benign.csv
+EVSE-B-charging-cryptojacking.csv,host,.csv,157.8,..\data\raw\host\Individual Files\EVSE-B-charging-cryptojacking.csv
+EVSE-B-CHARGING-ICMP-FLOOD.csv,host,.csv,6.26,..\data\raw\host\Individual Files\EVSE-B-CHARGING-ICMP-FLOOD.csv
+EVSE-B-CHARGING-ICMP-FRAGMENTATION_old.csv,host,.csv,5.7,..\data\raw\host\Individual Files\EVSE-B-CHARGING-ICMP-FRAGMENTATION_old.csv
+EVSE-B-CHARGING-OSFINGERPRINTING.csv,host,.csv,5.79,..\data\raw\host\Individual Files\EVSE-B-CHARGING-OSFINGERPRINTING.csv
+EVSE-B-CHARGING-PORTSCAN.csv,host,.csv,5.42,..\data\raw\host\Individual Files\EVSE-B-CHARGING-PORTSCAN.csv
+EVSE-B-CHARGING-PUSH-ACK-FLOOD.csv,host,.csv,5.79,..\data\raw\host\Individual Files\EVSE-B-CHARGING-PUSH-ACK-FLOOD.csv
+EVSE-B-CHARGING-SERVICE-DETECTION.csv,host,.csv,5.6,..\data\raw\host\Individual Files\EVSE-B-CHARGING-SERVICE-DETECTION.csv
+EVSE-B-CHARGING-SYN-FLOOD.csv,host,.csv,5.88,..\data\raw\host\Individual Files\EVSE-B-CHARGING-SYN-FLOOD.csv
+EVSE-B-CHARGING-SYN-STEALTH.csv,host,.csv,5.6,..\data\raw\host\Individual Files\EVSE-B-CHARGING-SYN-STEALTH.csv
+EVSE-B-CHARGING-SYNONYMOUS-IP-FLOOD.csv,host,.csv,5.6,..\data\raw\host\Individual Files\EVSE-B-CHARGING-SYNONYMOUS-IP-FLOOD.csv
+EVSE-B-CHARGING-TCP-FLOOD.csv,host,.csv,5.79,..\data\raw\host\Individual Files\EVSE-B-CHARGING-TCP-FLOOD.csv
+EVSE-B-CHARGING-UDP-FLOOD.csv,host,.csv,5.7,..\data\raw\host\Individual Files\EVSE-B-CHARGING-UDP-FLOOD.csv
+EVSE-B-CHARGING-VULNERABILITY-SCAN.csv,host,.csv,5.98,..\data\raw\host\Individual Files\EVSE-B-CHARGING-VULNERABILITY-SCAN.csv
+EVSE-B-ICMP-FRAGEMENTATION-UPDATED.csv,host,.csv,5.98,..\data\raw\host\Individual Files\EVSE-B-ICMP-FRAGEMENTATION-UPDATED.csv
+EVSE-B-IDLE-AGGRESSIVE-SCAN.csv,host,.csv,5.6,..\data\raw\host\Individual Files\EVSE-B-IDLE-AGGRESSIVE-SCAN.csv
+EVSE-B-idle-backdoor_2.csv,host,.csv,131.06,..\data\raw\host\Individual Files\EVSE-B-idle-backdoor_2.csv
+EVSE-B-idle-benign_updated.csv,host,.csv,137.84,..\data\raw\host\Individual Files\EVSE-B-idle-benign_updated.csv
+EVSE-B-IDLE-CRYPTOJACKING.csv,host,.csv,76.19,..\data\raw\host\Individual Files\EVSE-B-IDLE-CRYPTOJACKING.csv
+EVSE-B-idle-cryptojacking2.csv,host,.csv,58.8,..\data\raw\host\Individual Files\EVSE-B-idle-cryptojacking2.csv
+EVSE-B-IDLE-ICMP-FLOOD.csv,host,.csv,5.7,..\data\raw\host\Individual Files\EVSE-B-IDLE-ICMP-FLOOD.csv
+EVSE-B-IDLE-ICMP-FRAGMENTATION.csv,host,.csv,5.14,..\data\raw\host\Individual Files\EVSE-B-IDLE-ICMP-FRAGMENTATION.csv
+EVSE-B-IDLE-OSFINGERPINTING.csv,host,.csv,5.7,..\data\raw\host\Individual Files\EVSE-B-IDLE-OSFINGERPINTING.csv
+EVSE-B-IDLE-PORTSCAN.csv,host,.csv,5.7,..\data\raw\host\Individual Files\EVSE-B-IDLE-PORTSCAN.csv
+EVSE-B-IDLE-PUSH-ACK-FLOOD.csv,host,.csv,6.07,..\data\raw\host\Individual Files\EVSE-B-IDLE-PUSH-ACK-FLOOD.csv
+EVSE-B-IDLE-SERVICE-DETECTION.csv,host,.csv,5.6,..\data\raw\host\Individual Files\EVSE-B-IDLE-SERVICE-DETECTION.csv
+EVSE-B-IDLE-SLOWLORIS.csv,host,.csv,0.75,..\data\raw\host\Individual Files\EVSE-B-IDLE-SLOWLORIS.csv
+EVSE-B-IDLE-SYN-FLOOD.csv,host,.csv,5.88,..\data\raw\host\Individual Files\EVSE-B-IDLE-SYN-FLOOD.csv
+EVSE-B-IDLE-SYN-STEALTH.csv,host,.csv,5.6,..\data\raw\host\Individual Files\EVSE-B-IDLE-SYN-STEALTH.csv
+EVSE-B-IDLE-SYNONYMOUS-IP-FLOOD.csv,host,.csv,5.79,..\data\raw\host\Individual Files\EVSE-B-IDLE-SYNONYMOUS-IP-FLOOD.csv
+EVSE-B-IDLE-TCP-FLOOD.csv,host,.csv,5.7,..\data\raw\host\Individual Files\EVSE-B-IDLE-TCP-FLOOD.csv
+EVSE-B-IDLE-UDP-FLOOD.csv,host,.csv,5.51,..\data\raw\host\Individual Files\EVSE-B-IDLE-UDP-FLOOD.csv
+EVSE-B-IDLE-VULNERABILITY-SCAN.csv,host,.csv,5.7,..\data\raw\host\Individual Files\EVSE-B-IDLE-VULNERABILITY-SCAN.csv
+EVSE-B-MaliciousEV-AGRESSIVE-SCAN.csv,host,.csv,5.79,..\data\raw\host\Individual Files\EVSE-B-MaliciousEV-AGRESSIVE-SCAN.csv
+EVSE-B-MaliciousEV-OS-SCAN.csv,host,.csv,5.51,..\data\raw\host\Individual Files\EVSE-B-MaliciousEV-OS-SCAN.csv
+EVSE-B-MaliciousEV-PORTSCAN.csv,host,.csv,7.66,..\data\raw\host\Individual Files\EVSE-B-MaliciousEV-PORTSCAN.csv
+EVSE-B-MaliciousEV-SERVICE-DETECTION.csv,host,.csv,7.38,..\data\raw\host\Individual Files\EVSE-B-MaliciousEV-SERVICE-DETECTION.csv
+EVSE-B-MaliciousEV-SYN-STEALTH.csv,host,.csv,6.44,..\data\raw\host\Individual Files\EVSE-B-MaliciousEV-SYN-STEALTH.csv
+EVSE-B-MaliciousEV-VULNERABILITY-SCAN.csv,host,.csv,6.26,..\data\raw\host\Individual Files\EVSE-B-MaliciousEV-VULNERABILITY-SCAN.csv
+network toplogy_updated.pdf,network,.pdf,0.21,..\data\raw\network\network toplogy_updated.pdf
+pcap2csv.py,network,.py,0.0,..\data\raw\network\pcap2csv.py
+Readme.txt,network,.txt,0.0,..\data\raw\network\Readme.txt
+EVSE-A-charging-Aggressive-scan.csv,network,.csv,3.63,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-Aggressive-scan.csv
+EVSE-A-Charging-Benign.csv,network,.csv,0.01,..\data\raw\network\EVSE-A\csv\EVSE-A-Charging-Benign.csv
+EVSE-A-charging-icmp-flood.csv,network,.csv,0.0,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-icmp-flood.csv
+EVSE-A-charging-icmp-fragmentation.csv,network,.csv,0.01,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-icmp-fragmentation.csv
+EVSE-A-charging-os-fingerprinting.csv,network,.csv,1.68,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-os-fingerprinting.csv
+EVSE-A-charging-portscan.csv,network,.csv,2.84,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-portscan.csv
+EVSE-A-charging-push-ack-flood.csv,network,.csv,27.52,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-push-ack-flood.csv
+EVSE-A-charging-service-detection.csv,network,.csv,1.27,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-service-detection.csv
+EVSE-A-charging-slowLoris-scan.csv,network,.csv,0.74,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-slowLoris-scan.csv
+EVSE-A-charging-syn-flood.csv,network,.csv,26.6,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-syn-flood.csv
+EVSE-A-charging-syn-stealth.csv,network,.csv,2.83,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-syn-stealth.csv
+EVSE-A-charging-synonymous-ip.csv,network,.csv,26.32,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-synonymous-ip.csv
+EVSE-A-charging-tcp-flood.csv,network,.csv,26.26,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-tcp-flood.csv
+EVSE-A-charging-udp-flood.csv,network,.csv,3.09,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-udp-flood.csv
+EVSE-A-charging-vulnerability-scan.csv,network,.csv,3.25,..\data\raw\network\EVSE-A\csv\EVSE-A-charging-vulnerability-scan.csv
+EVSE-A-idle-aggressive-scan.csv,network,.csv,0.78,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-aggressive-scan.csv
+EVSE-A-idle-benign.csv,network,.csv,0.04,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-benign.csv
+EVSE-A-idle-icmp-fragmentation.csv,network,.csv,0.0,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-icmp-fragmentation.csv
+EVSE-A-idle-os-fingerprinting.csv,network,.csv,1.29,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-os-fingerprinting.csv
+EVSE-A-idle-portscan.csv,network,.csv,1.74,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-portscan.csv
+EVSE-A-idle-service-detection.csv,network,.csv,1.16,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-service-detection.csv
+EVSE-A-idle-slowloris-scan.csv,network,.csv,0.82,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-slowloris-scan.csv
+EVSE-A-idle-syn-flood.csv,network,.csv,26.53,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-syn-flood.csv
+EVSE-A-idle-syn-stealth-scan.csv,network,.csv,2.37,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-syn-stealth-scan.csv
+EVSE-A-idle-synonymous-ip.csv,network,.csv,26.33,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-synonymous-ip.csv
+EVSE-A-idle-tcp-flood.csv,network,.csv,26.4,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-tcp-flood.csv
+EVSE-A-idle-udp-flood.csv,network,.csv,3.17,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-udp-flood.csv
+EVSE-A-idle-vulnerability-scan.csv,network,.csv,1.14,..\data\raw\network\EVSE-A\csv\EVSE-A-idle-vulnerability-scan.csv
+EVSE-A-charging-Aggressive-scan.pcap,network,.pcap,2.48,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-Aggressive-scan.pcap
+EVSE-A-Charging-Benign.pcap,network,.pcap,0.91,..\data\raw\network\EVSE-A\pcaps\EVSE-A-Charging-Benign.pcap
+EVSE-A-charging-icmp-flood.pcap,network,.pcap,751.19,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-icmp-flood.pcap
+EVSE-A-charging-icmp-fragmentation.pcap,network,.pcap,5094.59,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-icmp-fragmentation.pcap
+EVSE-A-charging-os-fingerprinting.pcap,network,.pcap,0.68,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-os-fingerprinting.pcap
+EVSE-A-charging-portscan.pcap,network,.pcap,1.02,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-portscan.pcap
+EVSE-A-charging-push-ack-flood.pcap,network,.pcap,743.58,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-push-ack-flood.pcap
+EVSE-A-charging-service-detection.pcap,network,.pcap,0.57,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-service-detection.pcap
+EVSE-A-charging-slowLoris-scan.pcap,network,.pcap,0.91,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-slowLoris-scan.pcap
+EVSE-A-charging-syn-flood.pcap,network,.pcap,726.11,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-syn-flood.pcap
+EVSE-A-charging-syn-stealth.pcap,network,.pcap,1.07,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-syn-stealth.pcap
+EVSE-A-charging-synonymous-ip.pcap,network,.pcap,767.11,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-synonymous-ip.pcap
+EVSE-A-charging-tcp-flood.pcap,network,.pcap,743.44,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-tcp-flood.pcap
+EVSE-A-charging-udp-flood.pcap,network,.pcap,599.75,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-udp-flood.pcap
+EVSE-A-charging-vulnerability-scan.pcap,network,.pcap,1.53,..\data\raw\network\EVSE-A\pcaps\EVSE-A-charging-vulnerability-scan.pcap
+EVSE-A-idle-aggressive-scan.pcap,network,.pcap,0.24,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-aggressive-scan.pcap
+EVSE-A-idle-benign.pcap,network,.pcap,5.71,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-benign.pcap
+EVSE-A-idle-icmp-fragmentation.pcap,network,.pcap,7355.36,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-icmp-fragmentation.pcap
+EVSE-A-idle-os-fingerprinting.pcap,network,.pcap,0.74,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-os-fingerprinting.pcap
+EVSE-A-idle-portscan.pcap,network,.pcap,0.64,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-portscan.pcap
+EVSE-A-idle-service-detection.pcap,network,.pcap,0.28,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-service-detection.pcap
+EVSE-A-idle-slowloris-scan.pcap,network,.pcap,0.82,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-slowloris-scan.pcap
+EVSE-A-idle-syn-flood.pcap,network,.pcap,560.74,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-syn-flood.pcap
+EVSE-A-idle-syn-stealth-scan.pcap,network,.pcap,0.53,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-syn-stealth-scan.pcap
+EVSE-A-idle-synonymous-ip.pcap,network,.pcap,765.75,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-synonymous-ip.pcap
+EVSE-A-idle-tcp-flood.pcap,network,.pcap,536.6,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-tcp-flood.pcap
+EVSE-A-idle-udp-flood.pcap,network,.pcap,584.62,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-udp-flood.pcap
+EVSE-A-idle-vulnerability-scan.pcap,network,.pcap,0.27,..\data\raw\network\EVSE-A\pcaps\EVSE-A-idle-vulnerability-scan.pcap
+EVSE-B-charging-aggressive-scan.csv,network,.csv,13.68,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-aggressive-scan.csv
+EVSE-B-charging-icmp-flood.csv,network,.csv,0.01,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-icmp-flood.csv
+EVSE-B-charging-os-fingerprinting.csv,network,.csv,24.44,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-os-fingerprinting.csv
+EVSE-B-charging-port-scan.csv,network,.csv,63.86,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-port-scan.csv
+EVSE-B-charging-push-ack-flood.csv,network,.csv,31.21,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-push-ack-flood.csv
+EVSE-B-charging-service-detection-scan.csv,network,.csv,59.44,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-service-detection-scan.csv
+EVSE-B-charging-syn-flood.csv,network,.csv,30.39,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-syn-flood.csv
+EVSE-B-charging-syn-stealth.csv,network,.csv,77.1,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-syn-stealth.csv
+EVSE-B-charging-synonymous-ip-flood.csv,network,.csv,27.2,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-synonymous-ip-flood.csv
+EVSE-B-charging-tcp-flood.csv,network,.csv,26.87,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-tcp-flood.csv
+EVSE-B-charging-udp-flood.csv,network,.csv,3.34,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-udp-flood.csv
+EVSE-B-charging-vulnerability-scan.csv,network,.csv,39.73,..\data\raw\network\EVSE-B\csv\EVSE-B-charging-vulnerability-scan.csv
+EVSE-B-idle-aggressive-scan.csv,network,.csv,12.99,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-aggressive-scan.csv
+EVSE-B-idle-icmp-flood.csv,network,.csv,0.01,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-icmp-flood.csv
+EVSE-B-idle-icmp-fragmentation.csv,network,.csv,0.01,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-icmp-fragmentation.csv
+EVSE-B-idle-os-fingerprinting.csv,network,.csv,16.45,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-os-fingerprinting.csv
+EVSE-B-idle-port-scan.csv,network,.csv,28.1,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-port-scan.csv
+EVSE-B-idle-push-ack-flood.csv,network,.csv,30.92,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-push-ack-flood.csv
+EVSE-B-idle-service-detection.csv,network,.csv,11.97,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-service-detection.csv
+EVSE-B-idle-syn-flood.csv,network,.csv,29.9,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-syn-flood.csv
+EVSE-B-idle-syn-stealth-scan.csv,network,.csv,26.42,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-syn-stealth-scan.csv
+EVSE-B-idle-synonymous-ip-flood.csv,network,.csv,26.96,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-synonymous-ip-flood.csv
+EVSE-B-idle-tcp-flood.csv,network,.csv,26.97,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-tcp-flood.csv
+EVSE-B-idle-udp-flood.csv,network,.csv,3.16,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-udp-flood.csv
+EVSE-B-idle-vulnerability-scan.csv,network,.csv,18.53,..\data\raw\network\EVSE-B\csv\EVSE-B-idle-vulnerability-scan.csv
+EVSE-B-MaliciousEV-aggressive-scan.csv,network,.csv,5.82,..\data\raw\network\EVSE-B\csv\EVSE-B-MaliciousEV-aggressive-scan.csv
+EVSE-B-MaliciousEV-os-fingerprinting.csv,network,.csv,6.47,..\data\raw\network\EVSE-B\csv\EVSE-B-MaliciousEV-os-fingerprinting.csv
+EVSE-B-MaliciousEV-port-scan.csv,network,.csv,55.9,..\data\raw\network\EVSE-B\csv\EVSE-B-MaliciousEV-port-scan.csv
+EVSE-B-MaliciousEV-service-detection.csv,network,.csv,30.86,..\data\raw\network\EVSE-B\csv\EVSE-B-MaliciousEV-service-detection.csv
+EVSE-B-MaliciousEV-syn-stealth-scan.csv,network,.csv,80.71,..\data\raw\network\EVSE-B\csv\EVSE-B-MaliciousEV-syn-stealth-scan.csv
+EVSE-B-MaliciousEV-vulnerability-scan.csv,network,.csv,20.17,..\data\raw\network\EVSE-B\csv\EVSE-B-MaliciousEV-vulnerability-scan.csv
+EVSE-B-charging-aggressive-scan.pcap,network,.pcap,8.86,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-aggressive-scan.pcap
+EVSE-B-charging-icmp-flood.pcap,network,.pcap,780.8,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-icmp-flood.pcap
+EVSE-B-charging-os-fingerprinting.pcap,network,.pcap,12.61,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-os-fingerprinting.pcap
+EVSE-B-charging-port-scan.pcap,network,.pcap,28.27,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-port-scan.pcap
+EVSE-B-charging-push-ack-flood.pcap,network,.pcap,787.8,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-push-ack-flood.pcap
+EVSE-B-charging-service-detection-scan.pcap,network,.pcap,26.62,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-service-detection-scan.pcap
+EVSE-B-charging-syn-flood.pcap,network,.pcap,798.88,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-syn-flood.pcap
+EVSE-B-charging-syn-stealth.pcap,network,.pcap,33.63,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-syn-stealth.pcap
+EVSE-B-charging-synonymous-ip-flood.pcap,network,.pcap,782.37,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-synonymous-ip-flood.pcap
+EVSE-B-charging-tcp-flood.pcap,network,.pcap,783.04,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-tcp-flood.pcap
+EVSE-B-charging-udp-flood.pcap,network,.pcap,616.87,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-udp-flood.pcap
+EVSE-B-charging-vulnerability-scan.pcap,network,.pcap,18.71,..\data\raw\network\EVSE-B\pcaps\EVSE-B-charging-vulnerability-scan.pcap
+EVSE-B-idle-aggressive-scan.pcap,network,.pcap,6.02,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-aggressive-scan.pcap
+EVSE-B-idle-icmp-flood.pcap,network,.pcap,780.8,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-icmp-flood.pcap
+EVSE-B-idle-icmp-fragmentation.pcap,network,.pcap,6896.56,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-icmp-fragmentation.pcap
+EVSE-B-idle-os-fingerprinting.pcap,network,.pcap,6.83,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-os-fingerprinting.pcap
+EVSE-B-idle-port-scan.pcap,network,.pcap,11.35,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-port-scan.pcap
+EVSE-B-idle-push-ack-flood.pcap,network,.pcap,751.24,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-push-ack-flood.pcap
+EVSE-B-idle-service-detection.pcap,network,.pcap,4.77,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-service-detection.pcap
+EVSE-B-idle-syn-flood.pcap,network,.pcap,775.41,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-syn-flood.pcap
+EVSE-B-idle-syn-stealth-scan.pcap,network,.pcap,10.54,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-syn-stealth-scan.pcap
+EVSE-B-idle-synonymous-ip-flood.pcap,network,.pcap,765.29,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-synonymous-ip-flood.pcap
+EVSE-B-idle-tcp-flood.pcap,network,.pcap,711.28,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-tcp-flood.pcap
+EVSE-B-idle-udp-flood.pcap,network,.pcap,581.14,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-udp-flood.pcap
+EVSE-B-idle-vulnerability-scan.pcap,network,.pcap,7.47,..\data\raw\network\EVSE-B\pcaps\EVSE-B-idle-vulnerability-scan.pcap
+EVSE-B-MaliciousEV-aggressive-scan.pcap,network,.pcap,5.37,..\data\raw\network\EVSE-B\pcaps\EVSE-B-MaliciousEV-aggressive-scan.pcap
+EVSE-B-MaliciousEV-os-fingerprinting.pcap,network,.pcap,5.42,..\data\raw\network\EVSE-B\pcaps\EVSE-B-MaliciousEV-os-fingerprinting.pcap
+EVSE-B-MaliciousEV-port-scan.pcap,network,.pcap,25.14,..\data\raw\network\EVSE-B\pcaps\EVSE-B-MaliciousEV-port-scan.pcap
+EVSE-B-MaliciousEV-service-detection.pcap,network,.pcap,15.22,..\data\raw\network\EVSE-B\pcaps\EVSE-B-MaliciousEV-service-detection.pcap
+EVSE-B-MaliciousEV-syn-stealth-scan.pcap,network,.pcap,35.39,..\data\raw\network\EVSE-B\pcaps\EVSE-B-MaliciousEV-syn-stealth-scan.pcap
+EVSE-B-MaliciousEV-vulnerability-scan.pcap,network,.pcap,10.7,..\data\raw\network\EVSE-B\pcaps\EVSE-B-MaliciousEV-vulnerability-scan.pcap
+EVSE-B-PowerCombined.csv,power,.csv,7.94,..\data\raw\power\EVSE-B-PowerCombined.csv
+readme.txt,power,.txt,0.0,..\data\raw\power\readme.txt

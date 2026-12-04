@@ -1,0 +1,3 @@
+Model,Accuracy,Recall,Macro-F1,Training Time (s)
+DNN,0.9998,0.999,0.9995,5.98
+1D-CNN,0.9993,0.999,0.9984,19.45

@@ -1,0 +1,3 @@
+Modality,Accuracy,Recall,Macro-F1,Training Time (s)
+Power,1.0,1.0,1.0,0.29
+Host/HPC,0.9964,0.9928,0.9964,0.3

@@ -1,0 +1,33 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, type-checker, and build artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# Local datasets and generated processed data (large files)
+/data/raw/
+/data/processed/network_clean.csv
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini

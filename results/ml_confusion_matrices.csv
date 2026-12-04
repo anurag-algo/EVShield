@@ -1,0 +1,6 @@
+Model,True Negative,False Positive,False Negative,True Positive
+Logistic Regression,9,5,17,414338
+Decision Tree,12,2,17,414338
+Random Forest,14,0,25,414330
+XGBoost,14,0,33,414322
+MLP Classifier,11,3,7,414348
